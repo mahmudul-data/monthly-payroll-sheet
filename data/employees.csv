@@ -1,0 +1,25 @@
+id,name,department,job,basic_salary,allowance,advance
+E101,Adam Quinn,Sales,Sales officer,1500,80,0
+E102,Nora Shaw,Sales,Sales manager,2750,100,0
+E103,Ivan Nash,Warehouse,Warehouse helper,1050,60,0
+E104,Lena Kerr,Warehouse,Store keeper,1550,100,100
+E105,Marco Lowe,Delivery,Driver,1300,80,0
+E106,Priya Snow,Office,Accountant,2200,60,0
+E107,Omar Todd,Office,Office assistant,1250,80,0
+E108,Tessa Ross,Production,Packing operator,1200,60,0
+E109,Felix Reed,Sales,Sales officer,1550,80,0
+E110,Grace Hart,Sales,Sales manager,2600,60,100
+E111,Hugo Moss,Warehouse,Warehouse helper,1100,80,0
+E112,Mina Lane,Warehouse,Store keeper,1550,100,0
+E113,Peter York,Delivery,Driver,1350,80,100
+E114,Sofia Bell,Office,Accountant,2250,80,100
+E115,Victor Pike,Office,Office assistant,1250,80,100
+E116,Wendy Vance,Production,Packing operator,1200,80,0
+E117,Yusuf Park,Sales,Sales officer,1500,80,100
+E118,Clara Gray,Sales,Sales manager,2600,60,0
+E119,Dennis Marsh,Warehouse,Warehouse helper,1150,60,150
+E120,Elena Webb,Warehouse,Store keeper,1400,60,0
+E121,Frank Dunn,Delivery,Driver,1300,80,0
+E122,Holly Cole,Office,Accountant,2200,60,100
+E123,Isaac Hale,Office,Office assistant,1200,100,0
+E124,Julia Frost,Production,Packing operator,1200,60,200
